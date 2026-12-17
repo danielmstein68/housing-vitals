@@ -1578,8 +1578,9 @@ completions,us,COMPUTSA,2026-05-01,1328.0
 completions,us,COMPUTSA,2026-06-01,1345.0
 completions,us,COMPUTSA,2026-07-01,1283.0
 completions,us,COMPUTSA,2026-08-01,1177.0
-completions,us,COMPUTSA,2026-09-01,1194.0
-completions,us,COMPUTSA,2026-10-01,1272.0
+completions,us,COMPUTSA,2026-09-01,1202.0
+completions,us,COMPUTSA,2026-10-01,1266.0
+completions,us,COMPUTSA,2026-11-01,1109.0
 cpi_rent,us,CUSR0000SEHA,1981-01-01,84.7
 cpi_rent,us,CUSR0000SEHA,1981-02-01,85.2
 cpi_rent,us,CUSR0000SEHA,1981-03-01,85.9
@@ -14806,6 +14807,7 @@ mortgage_rate,us,MORTGAGE30US,2026-11-19,7.28
 mortgage_rate,us,MORTGAGE30US,2026-11-25,7.21
 mortgage_rate,us,MORTGAGE30US,2026-12-03,7.21
 mortgage_rate,us,MORTGAGE30US,2026-12-10,7.23
+mortgage_rate,us,MORTGAGE30US,2026-12-17,7.15
 new_home_sales,us,HSN1F,1963-01-01,591.0
 new_home_sales,us,HSN1F,1963-02-01,464.0
 new_home_sales,us,HSN1F,1963-03-01,461.0
@@ -18638,6 +18640,7 @@ permits,us,PERMIT,2026-07-01,1420083.3
 permits,us,PERMIT,2026-08-01,1424750.0
 permits,us,PERMIT,2026-09-01,1420916.7
 permits,us,PERMIT,2026-10-01,1410833.3
+permits,us,PERMIT,2026-11-01,1392250.0
 rent,lex,zori_city:25574,2015-01-01,852.7160033392822
 rent,lex,zori_city:25574,2015-02-01,848.2515071613416
 rent,lex,zori_city:25574,2015-03-01,852.2725252119487
@@ -20422,8 +20425,9 @@ starts,us,HOUST,2026-05-01,1182.0
 starts,us,HOUST,2026-06-01,1439.0
 starts,us,HOUST,2026-07-01,1369.0
 starts,us,HOUST,2026-08-01,1280.0
-starts,us,HOUST,2026-09-01,1191.0
-starts,us,HOUST,2026-10-01,1309.0
+starts,us,HOUST,2026-09-01,1197.0
+starts,us,HOUST,2026-10-01,1282.0
+starts,us,HOUST,2026-11-01,1191.0
 unemployment,ca,CAUR,1976-01-01,9.2
 unemployment,ca,CAUR,1976-02-01,9.2
 unemployment,ca,CAUR,1976-03-01,9.1

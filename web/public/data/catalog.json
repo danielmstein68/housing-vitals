@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:17:56+00:00",
+ "generated_at": "2026-12-17T17:14:40+00:00",
  "geos": [
   {
    "id": "us",
@@ -378,8 +378,8 @@
    "scope": "United States (SAAR, thousands)",
    "freq": "monthly",
    "start": "1968-01-01",
-   "end": "2026-10-01",
-   "n": 706,
+   "end": "2026-11-01",
+   "n": 707,
    "json": "series/completions/us.json",
    "csv": "csv/completions__us.csv"
   },
@@ -980,8 +980,8 @@
    "scope": "United States",
    "freq": "weekly",
    "start": "1971-04-02",
-   "end": "2026-12-10",
-   "n": 2907,
+   "end": "2026-12-17",
+   "n": 2908,
    "json": "series/mortgage_rate/us.json",
    "csv": "csv/mortgage_rate__us.csv"
   },
@@ -1078,8 +1078,8 @@
    "scope": "United States",
    "freq": "monthly",
    "start": "1960-12-01",
-   "end": "2026-10-01",
-   "n": 791,
+   "end": "2026-11-01",
+   "n": 792,
    "json": "series/permits/us.json",
    "csv": "csv/permits__us.csv"
   },
@@ -1204,8 +1204,8 @@
    "scope": "United States (SAAR, thousands)",
    "freq": "monthly",
    "start": "1959-01-01",
-   "end": "2026-10-01",
-   "n": 814,
+   "end": "2026-11-01",
+   "n": 815,
    "json": "series/starts/us.json",
    "csv": "csv/starts__us.csv"
   },
