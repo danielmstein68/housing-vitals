@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:14:40+00:00",
+ "generated_at": "2026-12-18T16:47:33+00:00",
  "geos": [
   {
    "id": "us",
@@ -1218,8 +1218,8 @@
    "scope": "California (SA)",
    "freq": "monthly",
    "start": "1976-01-01",
-   "end": "2026-10-01",
-   "n": 609,
+   "end": "2026-11-01",
+   "n": 610,
    "json": "series/unemployment/ca.json",
    "csv": "csv/unemployment__ca.csv"
   },
@@ -1232,8 +1232,8 @@
    "scope": "Kentucky (SA)",
    "freq": "monthly",
    "start": "1976-01-01",
-   "end": "2026-10-01",
-   "n": 609,
+   "end": "2026-11-01",
+   "n": 610,
    "json": "series/unemployment/ky.json",
    "csv": "csv/unemployment__ky.csv"
   },
@@ -1260,8 +1260,8 @@
    "scope": "New York State (SA)",
    "freq": "monthly",
    "start": "1976-01-01",
-   "end": "2026-10-01",
-   "n": 609,
+   "end": "2026-11-01",
+   "n": 610,
    "json": "series/unemployment/ny.json",
    "csv": "csv/unemployment__ny.csv"
   },
