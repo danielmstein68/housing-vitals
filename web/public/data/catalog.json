@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:58:22+00:00",
+ "generated_at": "2026-12-23T17:54:35+00:00",
  "geos": [
   {
    "id": "us",
@@ -868,8 +868,8 @@
    "scope": "United States",
    "freq": "monthly",
    "start": "1963-01-01",
-   "end": "2026-10-01",
-   "n": 766,
+   "end": "2026-11-01",
+   "n": 767,
    "json": "series/months_supply/us.json",
    "csv": "csv/months_supply__us.csv"
   },
@@ -994,8 +994,8 @@
    "scope": "United States (SAAR, thousands)",
    "freq": "monthly",
    "start": "1963-01-01",
-   "end": "2026-10-01",
-   "n": 766,
+   "end": "2026-11-01",
+   "n": 767,
    "json": "series/new_home_sales/us.json",
    "csv": "csv/new_home_sales__us.csv"
   },
@@ -1008,8 +1008,8 @@
    "scope": "California",
    "freq": "monthly",
    "start": "1988-12-01",
-   "end": "2026-10-01",
-   "n": 455,
+   "end": "2026-11-01",
+   "n": 456,
    "json": "series/permits/ca.json",
    "csv": "csv/permits__ca.csv"
   },
@@ -1022,8 +1022,8 @@
    "scope": "Kentucky",
    "freq": "monthly",
    "start": "1988-12-01",
-   "end": "2026-10-01",
-   "n": 455,
+   "end": "2026-11-01",
+   "n": 456,
    "json": "series/permits/ky.json",
    "csv": "csv/permits__ky.csv"
   },
@@ -1036,8 +1036,8 @@
    "scope": "New York State",
    "freq": "monthly",
    "start": "1988-12-01",
-   "end": "2026-10-01",
-   "n": 455,
+   "end": "2026-11-01",
+   "n": 456,
    "json": "series/permits/ny.json",
    "csv": "csv/permits__ny.csv"
   },
@@ -1050,8 +1050,8 @@
    "scope": "New York-Newark-Jersey City metro",
    "freq": "monthly",
    "start": "1988-12-01",
-   "end": "2026-10-01",
-   "n": 455,
+   "end": "2026-11-01",
+   "n": 456,
    "json": "series/permits/nyc.json",
    "csv": "csv/permits__nyc.csv"
   },
@@ -1064,8 +1064,8 @@
    "scope": "San Francisco-Oakland-Berkeley metro",
    "freq": "monthly",
    "start": "1988-12-01",
-   "end": "2026-10-01",
-   "n": 455,
+   "end": "2026-11-01",
+   "n": 456,
    "json": "series/permits/sf.json",
    "csv": "csv/permits__sf.csv"
   },
