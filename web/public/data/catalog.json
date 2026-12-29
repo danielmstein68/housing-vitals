@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:29:14+00:00",
+ "generated_at": "2026-12-29T18:49:29+00:00",
  "geos": [
   {
    "id": "us",
@@ -728,8 +728,8 @@
    "scope": "New York metro (Case-Shiller, SA)",
    "freq": "monthly",
    "start": "1987-01-01",
-   "end": "2026-09-01",
-   "n": 477,
+   "end": "2026-10-01",
+   "n": 478,
    "json": "series/hpi/nyc.json",
    "csv": "csv/hpi__nyc.csv"
   },
@@ -742,8 +742,8 @@
    "scope": "San Francisco metro (Case-Shiller, SA)",
    "freq": "monthly",
    "start": "1987-01-01",
-   "end": "2026-09-01",
-   "n": 477,
+   "end": "2026-10-01",
+   "n": 478,
    "json": "series/hpi/sf.json",
    "csv": "csv/hpi__sf.csv"
   },
@@ -756,8 +756,8 @@
    "scope": "United States (Case-Shiller National, SA)",
    "freq": "monthly",
    "start": "1987-01-01",
-   "end": "2026-09-01",
-   "n": 477,
+   "end": "2026-10-01",
+   "n": 478,
    "json": "series/hpi/us.json",
    "csv": "csv/hpi__us.csv"
   },
