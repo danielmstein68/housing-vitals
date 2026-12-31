@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:16:02+00:00",
+ "generated_at": "2026-12-31T18:42:23+00:00",
  "geos": [
   {
    "id": "us",
@@ -980,8 +980,8 @@
    "scope": "United States",
    "freq": "weekly",
    "start": "1971-04-02",
-   "end": "2026-12-24",
-   "n": 2909,
+   "end": "2026-12-31",
+   "n": 2910,
    "json": "series/mortgage_rate/us.json",
    "csv": "csv/mortgage_rate__us.csv"
   },
